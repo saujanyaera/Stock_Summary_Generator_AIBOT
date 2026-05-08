@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-openai
+openai
+python-dotenv
+pandas
+numpy
+requests
+chromadb
